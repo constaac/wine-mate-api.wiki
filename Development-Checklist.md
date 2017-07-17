@@ -13,26 +13,26 @@
 
 ## Back-end set-up
 - [x] Follow the [Rails API template checklist](rails-api-template-cklist) to set up the back end template.
-- [] Follow the [Heroku checklist](heroku-cklist) to set up the Heroku production hosting location.
+- [ ] Follow the [Heroku checklist](heroku-cklist) to set up the Heroku production hosting location.
 
 ## Create & seed tables via migration
 - [x] Then build the models and migrations to represent this data.
-- [] Verify in each table:
-  - [] `belongs_to :author` in migration has a corresponding `has_many :books` in the model file.
-  - [] Does `dependent :destroy` need to be included in the model with the `has_many`?
-  - [] Useful validations to consider in the model file:
-    - [] `validates :{column_name}, uniqueness: true` prevents duplicate entries for that column
-- [] Edit the db/seed.rb file to import seed data into the tables.
-  - [] Use `!` operator to ensure only validated seed data gets into the table; e.g., `Name.create!()`
-  - [] Use `.find_or_create_by!` method to prevent duplicating rows in a table; e.g., `Name.find_or_create_by({some parameters})`
-- [] Test your models using `bin/rails db:console`
+- [ ] Verify in each table:
+  - [ ] `belongs_to :author` in migration has a corresponding `has_many :books` in the model file.
+  - [ ] Does `dependent :destroy` need to be included in the model with the `has_many`?
+  - [ ] Useful validations to consider in the model file:
+    - [ ] `validates :{column_name}, uniqueness: true` prevents duplicate entries for that column
+- [ ] Edit the db/seed.rb file to import seed data into the tables.
+  - [ ] Use `!` operator to ensure only validated seed data gets into the table; e.g., `Name.create!()`
+  - [ ] Use `.find_or_create_by!` method to prevent duplicating rows in a table; e.g., `Name.find_or_create_by({some parameters})`
+- [ ] Test your models using `bin/rails db:console`
   - [x] `psql` useful checking commands:
     * `\dt` lists the tables.
     * `TABLE table-name` lists the content of the table.
-- [] Test & develop & re-test your API endpoints using `curl`. You may also write automated tests in `RSpec` if you choose.
+- [ ] Test & develop & re-test your API endpoints using `curl`. You may also write automated tests in `RSpec` if you choose.
 
 ## Front-end set-up
-- [] Before working on the front-end application, ensure all back-end endpoints work as expected.
+- [ ] Before working on the front-end application, ensure all back-end endpoints work as expected.
 
 ## Repo management
 
