@@ -1,7 +1,7 @@
 # Welcome to the Wine Mate API wiki!
 
-Deployed Site: https://constaac.github.io/wine-mate-front-end
-Front-end Repo: https://github.com/constaac/wine-mate-front-end
+* Deployed Site: https://constaac.github.io/wine-mate-front-end
+* Front-end Repo: https://github.com/constaac/wine-mate-front-end
 
 Wine Mate is designed with the user in mind to help manage their personal wine collection and wish list!
 
